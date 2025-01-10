@@ -1,0 +1,7 @@
+*.log
+*.log.*
+*.gz
+*.bak
+*.swp
+*.tmp
+.DS_Store
